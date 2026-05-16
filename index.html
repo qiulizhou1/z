@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 短剧工作流 · 自动化创作平台</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a1a;
+            color: #e0e0e0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        header h1 {
+            font-size: 3rem;
+            background: linear-gradient(135deg, #a855f7, #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 12px;
+        }
+        header p {
+            font-size: 1.2rem;
+            color: #9ca3af;
+        }
+        .workflow {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            justify-content: center;
+            margin-bottom: 50px;
+        }
+        .step {
+            background: #13132b;
+            border: 1px solid #2d2d5e;
+            border-radius: 20px;
+            padding: 30px 24px;
+            flex: 1 1 200px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .step:hover {
+            transform: translateY(-6px);
+            border-color: #a855f7;
+            box-shadow: 0 10px 30px rgba(168, 85, 247, 0.15);
+        }
+        .step-icon {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+        }
+        .step h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #f5f5f5;
+        }
+        .step p {
+            color: #9ca3af;
+            font-size: 0.95rem;
+        }
+        .features {
+            background: #13132b;
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 50px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+        .feature-icon {
+            font-size: 1.8rem;
+            background: #1e1e3a;
+            width: 50px;
+            height: 50px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .feature-text h4 {
+            color: #f5f5f5;
+            margin-bottom: 6px;
+        }
+        .feature-text p {
+            color: #9ca3af;
+            font-size: 0.9rem;
+        }
+        .cta {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .cta a {
+            background: linear-gradient(135deg, #a855f7, #6366f1);
+            color: white;
+            text-decoration: none;
+            padding: 14px 40px;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        .cta a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+        }
+        footer {
+            text-align: center;
+            color: #6b7280;
+            font-size: 0.9rem;
+            padding: 30px 0;
+            border-top: 1px solid #1e1e3a;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI 短剧工作流</h1>
+            <p>从剧本到成片，一个人就是一支剧组</p>
+        </header>
+
+        <!-- 核心流程 -->
+        <div class="workflow">
+            <div class="step">
+                <div class="step-icon">🧠</div>
+                <h3>智能剧本生成</h3>
+                <p>输入一句话灵感，GPT-4o 自动生成完整短剧剧本，含对白与场景描述。</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">🎙️</div>
+                <h3>AI 语音合成</h3>
+                <p>ElevenLabs 驱动，为每个角色赋予独特声线，支持多语言情感表达。</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">🎨</div>
+                <h3>画面批量生成</h3>
+                <p>Stable Diffusion 根据场景自动生成分镜图，风格统一，一键导出。</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">🎬</div>
+                <h3>自动剪辑合成</h3>
+                <p>图片、配音、字幕自动对齐，输出可直接发布的短视频成片。</p>
+            </div>
+        </div>
+
+        <!-- 亮点特性 -->
+        <div class="features">
+            <div class="feature-item">
+                <div class="feature-icon">⚡</div>
+                <div class="feature-text">
+                    <h4>10 分钟出片</h4>
+                    <p>传统制作需数天，现在喝杯咖啡的时间就能生成一条完整短剧。</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🧩</div>
+                <div class="feature-text">
+                    <h4>模块化流水线</h4>
+                    <p>每个步骤可单独替换模型，灵活适配你的创作习惯。</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">💸</div>
+                <div class="feature-text">
+                    <h4>成本降低 90%</h4>
+                    <p>无需演员、摄影、后期团队，单条成本从数千元降至几元。</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🌐</div>
+                <div class="feature-text">
+                    <h4>多平台发布</h4>
+                    <p>一键适配抖音、TikTok、YouTube Shorts 等比例和格式。</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta">
+            <a href="#">🚀 开始免费试用</a>
+        </div>
+
+        <footer>
+            <p>© 2025 AI Short Drama Workflow · 让创作回归想象力</p>
+        </footer>
+    </div>
+</body>
+</html>
